@@ -1,0 +1,88 @@
+[Script Info]
+Title: KawaSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Anna,75,&H00FFFFFF,&H00FFFFFF,&H19533B3B,&H910E0807,0,0,0,0,100,100,0,0,1,3.5,1.5,2,135,135,75,1
+Style: Signs,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: Song,Bolton,60,&H00D2E4F8,&H00FFFFFF,&H194A1C0A,&H910E0807,0,0,0,0,100,100,0,0,1,3.5,1.5,2,135,135,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.11,0:00:14.26,Default,Lord Hades,0,0,0,,I have gathered that relations\Nare not particularly harmonious, and thus,
+Dialogue: 0,0:00:14.26,0:00:15.45,Default,Lord Hades,0,0,0,,I harbour concern.
+Dialogue: 0,0:00:16.48,0:00:17.74,Default,Lord Hades,0,0,0,,I pray for you take care yourself.
+Dialogue: 0,0:00:18.79,0:00:20.29,Default,Lunia,0,0,0,,{\i1}I have practiced a deception upon you.
+Dialogue: 0,0:00:20.84,0:00:24.22,Default,Lunia,0,0,0,,{\i1}Though I purported to visit my brother,\Nit is to discuss my departure from this house.
+Dialogue: 0,0:00:25.08,0:00:27.14,Default,Lunia,0,0,0,,{\i1}Trouble not yourself on my account.
+Dialogue: 0,0:00:30.97,0:00:33.29,Default,Lord Hades,0,0,0,,How long do you intend to stay this time?
+Dialogue: 0,0:00:34.40,0:00:38.38,Default,Lunia,0,0,0,,My intention is solely to grace the ceremony\Nwith my presence. Thus, until nightfall...
+Dialogue: 0,0:00:38.38,0:00:39.92,Default,Lord Hades,0,0,0,,Very well.
+Dialogue: 0,0:00:40.69,0:00:43.56,Default,Lunia,0,0,0,,{\i1}Dissolving my union with Lord Hades\Nis for the sake of the children.
+Dialogue: 0,0:00:44.96,0:00:46.80,Default,Lunia,0,0,0,,{\i1}Though I am loath to face my brother...
+Dialogue: 0,0:00:47.38,0:00:50.58,Default,Lunia,0,0,0,,{\i1}to negotiate my departure\Nby letters bears too great a peril.
+Dialogue: 0,0:00:51.42,0:00:53.29,Default,Lunia,0,0,0,,{\i1}If the meeting be but brief...
+Dialogue: 0,0:00:54.49,0:00:57.89,Default,Lunia,0,0,0,,{\i1}The ceremony shall be attended\Nby a multitude of guests.
+Dialogue: 0,0:00:58.29,0:01:02.27,Default,Lunia,0,0,0,,{\i1}With his wife present, surely he cannot\Ntorment me as he did in the past.
+Dialogue: 0,0:01:03.40,0:01:08.05,Default,Lunia,0,0,0,,{\i1}It does make one wonder... precisely what manner of woman my brother has taken to wife.
+Dialogue: 0,0:01:10.22,0:01:12.66,Default,Emma,0,0,0,,L-Lady Lunia.
+Dialogue: 0,0:01:13.92,0:01:15.74,Default,Emma,0,0,0,,We are deeply honoured by your visitation.
+Dialogue: 0,0:01:17.85,0:01:19.30,Default,Emma,0,0,0,,Welcome home.
+Dialogue: 0,0:01:20.27,0:01:23.37,Default,Emma,0,0,0,,I am Emma,\Nthe wife of Lord Nike.
+Dialogue: 0,0:01:24.16,0:01:27.47,Default,Lunia,0,0,0,,Please forgive my tardy salutations. I am Lunia.
+Dialogue: 0,0:01:28.47,0:01:30.96,Default,Lunia,0,0,0,,{\i1}She appears of a rather\Ntimorous disposition.
+Dialogue: 0,0:01:30.96,0:01:31.88,Default,Nike,0,0,0,,Lunia.
+Dialogue: 0,0:01:33.57,0:01:36.39,Default,Nike,0,0,0,,You have arrived.\NYou certainly took your leisure.
+Dialogue: 0,0:01:36.39,0:01:37.68,Default,Lunia,0,0,0,,Brother.
+Dialogue: 0,0:01:38.55,0:01:40.04,Default,Lunia,0,0,0,,It has been an age.
+Dialogue: 0,0:01:40.04,0:01:42.07,Default,Emma,0,0,0,,E-Erm... Lord Nike.
+Dialogue: 0,0:01:42.44,0:01:45.26,Default,Emma,0,0,0,,Father has but now\Nsummoned you to the study...
+Dialogue: 0,0:01:45.60,0:01:48.53,Default,Nike,0,0,0,,Come, Lunia. Let us make haste to the main hall.
+Dialogue: 0,0:01:48.53,0:01:51.39,Default,Nike,0,0,0,,All are eager to behold you\Nafter so long an absence.
+Dialogue: 0,0:01:53.38,0:01:57.03,Default,Lunia,0,0,0,,Brother? Did not your lady wife\Nbear a message...?
+Dialogue: 0,0:01:57.03,0:01:59.13,Default,Emma,0,0,0,,Ah, pay Emma no heed.
+Dialogue: 0,0:01:59.75,0:02:03.96,Default,Emma,0,0,0,,Were it a matter of importance,\NFather would scarce entrust it to her.
+Dialogue: 0,0:02:04.53,0:02:07.18,Default,Emma,0,0,0,,She is a thoroughly worthless woman.
+Dialogue: 0,0:02:10.96,0:02:11.45,Default,Guest,0,0,0,,Excuse me.
+Dialogue: 0,0:02:11.77,0:02:12.94,Default,Guest,0,0,0,,Farewell.
+Dialogue: 0,0:02:12.94,0:02:16.69,Default,Lunia,0,0,0,,Brother, I desire\Na private audience with you.
+Dialogue: 0,0:02:17.12,0:02:19.21,Default,Nike,0,0,0,,Indeed, I am aware.
+Dialogue: 0,0:02:19.65,0:02:22.38,Default,Nike,0,0,0,,Await my arrival in the east drawing room.
+Dialogue: 0,0:02:22.76,0:02:25.40,Default,Nike,0,0,0,,We shall not be disturbed there.
+Dialogue: 0,0:02:27.39,0:02:29.25,Default,Count Persephone,0,0,0,,Did I not command you summon Nike?!
+Dialogue: 0,0:02:29.77,0:02:32.74,Default,Count Persephone,0,0,0,,Are you incapable of conveying\Neven so simple a message?
+Dialogue: 0,0:02:33.66,0:02:34.77,Default,Emma,0,0,0,,I beg your forgiveness.
+Dialogue: 0,0:02:35.51,0:02:38.48,Default,Emma,0,0,0,,Pray, have mercy.
+Dialogue: 0,0:02:39.32,0:02:42.11,Default,Lunia,0,0,0,,{\i1}It is terrifying how nothing has altered.
+Dialogue: 0,0:02:43.07,0:02:46.10,Default,Lunia,0,0,0,,{\i1}What a grotesque\Nand warped lineage is mine...
+Dialogue: 0,0:02:47.18,0:02:48.84,Default,Nike,0,0,0,,I have kept you waiting, Lunia.
+Dialogue: 0,0:02:49.43,0:02:54.76,Default,Lunia,0,0,0,,Brother, I thank you for granting me\Nyour time, despite your many burdens.
+Dialogue: 0,0:02:57.15,0:02:59.53,Default,Lunia,0,0,0,,Regarding the matter of which I wrote...
+Dialogue: 0,0:03:00.10,0:03:01.67,Default,Nike,0,0,0,,Be seated.
+Dialogue: 0,0:03:04.04,0:03:08.67,Default,Lunia,0,0,0,,What led you to presume that my union\Nwith Lord Hades was foundering?
+Dialogue: 0,0:03:11.25,0:03:14.07,Default,Nike,0,0,0,,You are immature and ill-fitted\Nfor the state of matrimony.
+Dialogue: 0,0:03:14.07,0:03:16.35,Default,Nike,0,0,0,,And Lord Hades himself\Nappears rather eccentric.
+Dialogue: 0,0:03:17.04,0:03:20.81,Default,Nike,0,0,0,,Above all, seven years have elapsed,\Nand yet no issue has been born.
+Dialogue: 0,0:03:21.39,0:03:23.39,Default,Nike,0,0,0,,I have touched a nerve, have I not?
+Dialogue: 0,0:03:25.07,0:03:28.86,Default,Nike,0,0,0,,Incidentally, I have ordered\Nyour chambers prepared.
+Dialogue: 0,0:03:28.86,0:03:31.50,Default,Nike,0,0,0,,I have also procured\Nnew gowns for your stay.
+Dialogue: 0,0:03:31.50,0:03:32.95,Default,Nike,0,0,0,,You are at liberty to use them.
+Dialogue: 0,0:03:34.22,0:03:36.40,Default,Lunia,0,0,0,,There is no need. I—
+Dialogue: 0,0:03:36.40,0:03:37.70,Default,Nike,0,0,0,,Silence!
+Dialogue: 0,0:03:39.02,0:03:42.33,Default,Nike,0,0,0,,If you do not wish to abide in your chambers,\Nperhaps you would prefer mine?
+Dialogue: 0,0:03:42.92,0:03:44.94,Default,Nike,0,0,0,,I would not object\Nto such an arrangement.
+Dialogue: 0,0:03:47.50,0:03:54.54,Default,Nike,0,0,0,,Surely you arrived knowing full well\NI would not lend my aid without recompense...
+Dialogue: 0,0:03:56.65,0:03:57.97,Default,Lunia,0,0,0,,{\i1}I have been deceived!
+Dialogue: 0,0:04:00.02,0:04:29.95,Default,ED,0,0,0,,{Song}
+Dialogue: 0,0:04:00.83,0:04:06.49,Song,ED,0,0,0,,{\fad(300,300)}If we were meant to see the spring,
+Dialogue: 0,0:04:06.49,0:04:12.24,Song,ED,0,0,0,,{\fad(300,300)}I could take you to a world of our own.
+Dialogue: 0,0:04:12.56,0:04:17.10,Song,ED,0,0,0,,{\fad(300,300)}But still, the lingering thorns,
+Dialogue: 0,0:04:17.31,0:04:21.02,Song,ED,0,0,0,,{\fad(300,300)}And the coldness of the melting snow
+Dialogue: 0,0:04:21.38,0:04:26.66,Song,ED,0,0,0,,{\fad(300,600)}Still holds me in its embrace.
+Dialogue: 0,0:04:28.09,0:04:29.99,Song,Staff,0,0,0,,{\fad(220,0)\fs30\pos(964,972)\c&HE3E2DE&\3c&H040000&\blur0.6}Subbed by KawaSubs\N\NTL: ToonsHub / ED: geckyzz

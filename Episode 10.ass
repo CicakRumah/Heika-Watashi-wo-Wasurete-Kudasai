@@ -1,0 +1,101 @@
+[Script Info]
+Title: KawaSubs
+ScriptType: v4.00+
+WrapStyle: 2
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Anna,75,&H00FFFFFF,&H00FFFFFF,&H19533B3B,&H910E0807,0,0,0,0,100,100,0,0,1,3.5,1.5,2,135,135,75,1
+Style: Signs,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: Song,Bolton,60,&H00D2E4F8,&H00FFFFFF,&H194A1C0A,&H910E0807,0,0,0,0,100,100,0,0,1,3.5,1.5,2,135,135,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.31,0:00:14.00,Default,Lunia,0,0,0,,{\i1}My wretched family...\NI never wished to see them again.
+Dialogue: 0,0:00:14.97,0:00:18.69,Default,Lunia,0,0,0,,{\i1}But if I accept my brother's assistance,
+Dialogue: 0,0:00:18.69,0:00:21.02,Default,Lunia,0,0,0,,{\i1}I might be able to divorce Lord Hades...
+Dialogue: 0,0:00:24.20,0:00:26.21,Default,Lord Hades,0,0,0,,You're Helios, aren't you?
+Dialogue: 0,0:00:29.28,0:00:31.49,Default,Lord Hades,0,0,0,,Do you want to learn magic?
+Dialogue: 0,0:00:31.49,0:00:32.55,Default,Helios,0,0,0,,Huh...?
+Dialogue: 0,0:00:32.55,0:00:33.93,Default,Lord Hades,0,0,0,,I won't force you.
+Dialogue: 0,0:00:35.07,0:00:37.12,Default,Lord Hades,0,0,0,,If you're interested, I'll teach you.
+Dialogue: 0,0:00:39.03,0:00:40.85,Default,Lord Hades,0,0,0,,{\i1}You possess a talent for magic.
+Dialogue: 0,0:00:43.06,0:00:45.16,Default,Helios,0,0,0,,I'm interested, but...
+Dialogue: 0,0:00:45.16,0:00:47.61,Default,Helios,0,0,0,,I don't wanna learn from you, Duke.
+Dialogue: 0,0:00:48.20,0:00:49.23,Default,Lord Hades,0,0,0,,Is that so?
+Dialogue: 0,0:00:50.00,0:00:51.62,Default,Lord Hades,0,0,0,,In that case, take this.
+Dialogue: 0,0:00:53.50,0:00:54.58,Default,Helios,0,0,0,,A key?
+Dialogue: 0,0:00:55.76,0:00:58.70,Default,Lord Hades,0,0,0,,There's a library\Non the ground floor of the West Wing.
+Dialogue: 0,0:00:59.68,0:01:02.00,Default,Lord Hades,0,0,0,,Within, you can find books about magic.
+Dialogue: 0,0:01:02.00,0:01:03.78,Default,Lord Hades,0,0,0,,You can use it whenever you like.
+Dialogue: 0,0:01:05.04,0:01:06.51,Default,Lunia,0,0,0,,{\i1}What shall I do?
+Dialogue: 0,0:01:06.51,0:01:09.99,Default,Lunia,0,0,0,,{\i1}Discussions regarding the dissolution\Nof our union have reached an impasse.
+Dialogue: 0,0:01:09.99,0:01:12.52,Default,Lunia,0,0,0,,{\i1}Truly, were I to heed Brother's counsel,
+Dialogue: 0,0:01:12.52,0:01:15.51,Default,Lunia,0,0,0,,{\i1}perchance I could persuade him,\Nutilizing my family estate as a pretext.
+Dialogue: 0,0:01:16.03,0:01:17.77,Default,Lunia,0,0,0,,{\i1}And yet, I bear no wish to face them.
+Dialogue: 0,0:01:17.25,0:01:18.44,Default,Helion,0,0,0,,{\an8}Whoa!
+Dialogue: 0,0:01:19.23,0:01:20.44,Default,Lunia,0,0,0,,Helios?
+Dialogue: 0,0:01:21.17,0:01:23.93,Default,Lunia,0,0,0,,What's with all those books?
+Dialogue: 0,0:01:24.38,0:01:29.41,Default,Helios,0,0,0,,The Duke said that I can read\Nthe books in the library whenever I want.
+Dialogue: 0,0:01:31.91,0:01:34.18,Default,Helios,0,0,0,,I—It's not like I'm getting friendly with him!
+Dialogue: 0,0:01:34.18,0:01:37.88,Default,Helios,0,0,0,,Uranus does nothing but practice\Nhis swordsmanship, leaving me alone.
+Dialogue: 0,0:01:38.38,0:01:39.82,Default,Helios,0,0,0,,So I...
+Dialogue: 0,0:01:40.97,0:01:43.59,Default,Lunia,0,0,0,,You really love books, don't you?
+Dialogue: 0,0:01:45.02,0:01:46.67,Default,Helios,0,0,0,,{\fad(0,660)}Mhm.{Yeah, let's break English a bit here lol. It is "yeah", but I wanna emphasize his clumsiness}
+Dialogue: 0,0:01:46.87,0:01:48.81,Default,Lunia,0,0,0,,{\i1}When I resided at my family estate,
+Dialogue: 0,0:01:48.81,0:01:50.85,Default,Lunia,0,0,0,,{\i1}I, too, would oft sequester myself\Nwithin the library.
+Dialogue: 0,0:01:51.49,0:01:53.30,Default,Lunia,0,0,0,,{\i1}I held a fondness\Nfor books, naturally, but...
+Dialogue: 0,0:01:53.30,0:01:55.28,Default,Lunia,0,0,0,,{\i1}That was not the sole cause.
+Dialogue: 0,0:01:55.28,0:01:56.50,Default,Nike,0,0,0,,{\i1}Lunia.
+Dialogue: 0,0:01:57.28,0:01:59.61,Default,Nike,0,0,0,,{\i1}Where have you absconded to?
+Dialogue: 0,0:02:01.08,0:02:02.61,Default,Nike,0,0,0,,{\i1}Is she not present?
+Dialogue: 0,0:02:03.20,0:02:06.07,Default,Nike,0,0,0,,{\i1}I was rather in the mood\Nto make her weep to alleviate my ennui.
+Dialogue: 0,0:02:13.76,0:02:15.49,Default,Lunia,0,0,0,,{\i1}What a lovely flower.
+Dialogue: 0,0:02:16.07,0:02:18.33,Default,Lunia,0,0,0,,{\i1}I should very much like to behold a real one.
+Dialogue: 0,0:02:18.33,0:02:18.82,Default,Nike,0,0,0,,{\i1}Ay!
+Dialogue: 0,0:02:20.28,0:02:22.66,Default,Nike,0,0,0,,{\i1}Answer me if you are present.
+Dialogue: 0,0:02:24.06,0:02:28.28,Default,Lunia,0,0,0,,{\i1}To my brother,\NI was naught but a plaything.
+Dialogue: 0,0:02:29.40,0:02:31.61,Default,Lunia,0,0,0,,{\i1}I have been tormented by him,\Ntime and time again.
+Dialogue: 0,0:02:32.73,0:02:35.89,Default,Lunia,0,0,0,,{\i1}Surely, it is permissible for me to\Nexploit Brother in return.
+Dialogue: 0,0:02:37.06,0:02:38.58,Default,Lunia,0,0,0,,{\i1}I have decided.
+Dialogue: 0,0:02:39.19,0:02:42.19,Default,Lunia,0,0,0,,{\i1}If he professes a desire\Nto offer aid, then aid he shall.
+Dialogue: 0,0:02:43.53,0:02:46.15,Default,Lord Hades,0,0,0,,The anniversary of House Persephone?
+Dialogue: 0,0:02:47.11,0:02:50.72,Default,Lunia,0,0,0,,As I have returned from my convalescence,\Nthey insist that inasmuch to make an appearance.
+Dialogue: 0,0:02:50.72,0:02:51.52,Default,Lord Hades,0,0,0,,I understand.
+Dialogue: 0,0:02:52.62,0:02:56.64,Default,Lord Hades,0,0,0,,Upon the occasion of your eldest brother's\Nmatrimony, we did dispatch a celebratory gift.
+Dialogue: 0,0:02:56.64,0:02:59.16,Default,Lord Hades,0,0,0,,Upon reflection, we have yet\Nto dispatch a gift for the birth.
+Dialogue: 0,0:03:00.01,0:03:01.79,Default,Lunia,0,0,0,,Brother has taken a wife?
+Dialogue: 0,0:03:01.79,0:03:03.23,Default,Lord Hades,0,0,0,,It has been nearly three years.
+Dialogue: 0,0:03:04.55,0:03:07.21,Default,Lunia,0,0,0,,{\i1}Brother is wed\Nand has even sired a child?
+Dialogue: 0,0:03:07.66,0:03:09.87,Default,Lunia,0,0,0,,{\i1}I ponder if he has somewhat\Ncomposed himself.
+Dialogue: 0,0:03:10.84,0:03:12.34,Default,Lunia,0,0,0,,Thus, well...
+Dialogue: 0,0:03:12.34,0:03:14.38,Default,Lunia,0,0,0,,Regarding the children...
+Dialogue: 0,0:03:14.38,0:03:16.70,Default,Uranus,0,0,0,,Hades! There you are!
+Dialogue: 0,0:03:16.70,0:03:18.27,Default,Uranus,0,0,0,,I've been looking for you!
+Dialogue: 0,0:03:18.27,0:03:20.41,Default,Uranus,0,0,0,,For someone who said\Nwe'd practice every day...
+Dialogue: 0,0:03:20.41,0:03:21.92,Default,Uranus,0,0,0,,you sure hide a lot!
+Dialogue: 0,0:03:21.92,0:03:22.92,Default,Lunia,0,0,0,,Uranus...
+Dialogue: 0,0:03:24.65,0:03:25.88,Default,Lord Hades,0,0,0,,Do not worry.
+Dialogue: 0,0:03:26.29,0:03:28.53,Default,Lord Hades,0,0,0,,I shall look after the two of them.
+Dialogue: 0,0:03:30.61,0:03:31.83,Default,Lunia,0,0,0,,{\i1}I am well aware.
+Dialogue: 0,0:03:33.03,0:03:35.25,Default,Lunia,50,0,0,,{\an1\i1}For both Uranus and Helios...
+Dialogue: 0,0:03:35.78,0:03:38.77,Default,Lunia,0,0,0,,{\i1}...their current environment here\Nis not unpleasant.
+Dialogue: 0,0:03:39.67,0:03:40.72,Default,Lunia,0,0,0,,{\i1}Nevertheless...
+Dialogue: 0,0:03:41.60,0:03:42.80,Default,Lord Hades,0,0,0,,Since our union...
+Dialogue: 0,0:03:42.80,0:03:44.77,Default,Lord Hades,0,0,0,,whilst you have resided within this manor,
+Dialogue: 0,0:03:44.77,0:03:47.89,Default,Lord Hades,0,0,0,,I believe you have not returned\Nto your family estate even once.
+Dialogue: 0,0:03:50.05,0:03:53.21,Default,Lord Hades,0,0,0,,I have gathered that relations are not\Nparticularly harmonious, and thus,
+Dialogue: 0,0:03:53.21,0:03:53.88,Default,Lord Hades,0,0,0,,I harbour concern.
+Dialogue: 0,0:03:55.30,0:03:56.79,Default,Lord Hades,0,0,0,,I pray for your safety.
+Dialogue: 0,0:03:58.79,0:04:00.02,Default,Lunia,0,0,0,,Thanks.
+Dialogue: 0,0:04:00.02,0:04:29.95,Default,ED,0,0,0,,{Song}
+Dialogue: 0,0:04:00.83,0:04:06.49,Song,ED,0,0,0,,{\fad(300,300)}If we were meant to see the spring,
+Dialogue: 0,0:04:06.49,0:04:12.24,Song,ED,0,0,0,,{\fad(300,300)}I could take you to a world of our own.
+Dialogue: 0,0:04:12.56,0:04:17.10,Song,ED,0,0,0,,{\fad(300,300)}But still, the lingering thorns,
+Dialogue: 0,0:04:17.31,0:04:21.02,Song,ED,0,0,0,,{\fad(300,300)}And the coldness of the melting snow
+Dialogue: 0,0:04:21.38,0:04:26.66,Song,ED,0,0,0,,{\fad(300,600)}Still holds me in its embrace.
+Dialogue: 0,0:04:28.09,0:04:29.99,Song,Staff,0,0,0,,{\fad(220,0)\fs30\pos(964,972)\c&HE3E2DE&\3c&H040000&\blur0.6}Subbed by KawaSubs\N\NTL: ToonsHub / ED: geckyzz
